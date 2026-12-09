@@ -3,7 +3,7 @@
 ## Team Details
 * **Student 1:** Bar nahman | 207851213
 * **Student 2:** Oudai Jumaa | 206977902
-* **GitHub Repository:** [https://github.com/your-username/smart-campus-parking-ex6]
+* **GitHub Repository:** https://github.com/Bar04111/ex6
 * **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
 
 ## 4-Layer System Architecture
@@ -25,7 +25,7 @@
 * **AI Workflows:** Used AI for JavaFX thread-safety review (`TODO 3`) and to generate the server-crash UI resilience test (`test05`).
 
 ## Verification Checklist
-- [ ] `OcsfPlusFrameworkTest` (1/1) - PASSED
-- [ ] `ParkingServerIntegrationTest` (5/5) - PASSED
-- [ ] `ParkingClientServiceTest` (2/2) - PASSED
-- [ ] `ParkingBoardControllerTest` (5/5, including AI-generated `test05`) - PASSED
+- [v] `OcsfPlusFrameworkTest` (1/1) - PASSED
+- [v] `ParkingServerIntegrationTest` (5/5) - PASSED
+- [v] `ParkingClientServiceTest` (2/2) - PASSED
+- [v] `ParkingBoardControllerTest` (5/5, including AI-generated `test05`) - PASSED
